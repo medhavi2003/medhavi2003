@@ -2,7 +2,7 @@
 
 🎓 Data Science Undergraduate at SLIIT  
 🤖 Data Scientist | Data Analyst | AI/ML Enthusiast  
-💻 Full-Stack AI Develope  
+💻 Full-Stack AI Developer 
 
 ---
 
